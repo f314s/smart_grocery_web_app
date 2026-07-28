@@ -1,0 +1,13 @@
+{
+    "recipes": [
+        {
+            "slug": "your-recipe-slug",
+            "name_en": "Your Recipe Name",
+            "description": "Short description of the dish.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Ingredient as listed in products catalog", "quantity_in_base_unit": 100.000, "scaling_mode": "linear", "sort_order": 1 }
+            ]
+        }
+    ]
+}

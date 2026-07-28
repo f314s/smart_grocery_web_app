@@ -1,0 +1,31 @@
+name_en,category,base_unit,package_size,price_bdt,price_unit,last_updated_at,source_note
+Rice (miniket),Grains,g,1000,75.00,kg,2026-07-28,Manual reference price
+Rice (nazirshail),Grains,g,1000,85.00,kg,2026-07-28,Manual reference price
+Atta (wheat flour),Grains,g,1000,55.00,kg,2026-07-28,Manual reference price
+Suji (semolina),Grains,g,500,60.00,kg,2026-07-28,Manual reference price
+Masur dal (red lentil),Pulses,g,1000,160.00,kg,2026-07-28,Manual reference price
+Cholar dal (chana dal),Pulses,g,1000,140.00,kg,2026-07-28,Manual reference price
+Mung dal,Pulses,g,1000,180.00,kg,2026-07-28,Manual reference price
+Boot dal,Pulses,g,1000,120.00,kg,2026-07-28,Manual reference price
+Turmeric powder,Spices,g,200,80.00,kg,2026-07-28,Manual reference price
+Red chili powder,Spices,g,200,95.00,kg,2026-07-28,Manual reference price
+Coriander powder,Spices,g,200,65.00,kg,2026-07-28,Manual reference price
+Cumin powder,Spices,g,100,110.00,kg,2026-07-28,Manual reference price
+Garam masala,Spices,g,100,250.00,kg,2026-07-28,Manual reference price
+Bay leaves,Spices,g,50,180.00,kg,2026-07-28,Manual reference price
+Onion (local),Vegetables,g,1000,90.00,kg,2026-07-28,Manual reference price
+Potato,Vegetables,g,1000,55.00,kg,2026-07-28,Manual reference price
+Garlic,Vegetables,g,250,60.00,kg,2026-07-28,Manual reference price
+Ginger,Vegetables,g,250,75.00,kg,2026-07-28,Manual reference price
+Green chili,Vegetables,g,250,40.00,kg,2026-07-28,Manual reference price
+Soybean oil (5L bottle),Cooking essentials,ml,5000,880.00,L,2026-07-28,Manual reference price
+Mustard oil,Cooking essentials,ml,1000,320.00,L,2026-07-28,Manual reference price
+Ghee,Cooking essentials,g,1000,1200.00,kg,2026-07-28,Manual reference price
+Salt,Cooking essentials,g,1000,35.00,kg,2026-07-28,Manual reference price
+Sugar,Others,g,1000,130.00,kg,2026-07-28,Manual reference price
+Tea leaves,Others,g,500,350.00,kg,2026-07-28,Manual reference price
+Eggs (12pc pack),Others,pc,12,150.00,pk,2026-07-28,Manual reference price
+Milk (1L packet),Others,ml,1000,75.00,L,2026-07-28,Manual reference price
+Lentil noodles (pasta),Pasta,g,500,90.00,kg,2026-07-28,Manual reference price
+Tomato,Vegetables,g,1000,60.00,kg,2026-07-28,Manual reference price
+Plain yogurt,Others,ml,500,40.00,L,2026-07-28,Manual reference price

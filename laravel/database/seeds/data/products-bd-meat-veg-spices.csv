@@ -1,0 +1,31 @@
+name_en,category,base_unit,package_size,price_bdt,price_unit,last_updated_at,source_note
+"Hilsa fish (ilish)",Meat,g,1000,1800.00,kg,2026-07-28,Bangladesh wet-market reference
+"Rohu (rui) fish",Meat,g,1000,450.00,kg,2026-07-28,Bangladesh wet-market reference
+"Katla fish",Meat,g,1000,380.00,kg,2026-07-28,Bangladesh wet-market reference
+"Tilapia (pangash)",Meat,g,1000,220.00,kg,2026-07-28,Bangladesh wet-market reference
+"Prawn (chingri)",Meat,g,500,1200.00,kg,2026-07-28,Bangladesh wet-market reference
+"Chicken (broiler, whole)",Meat,g,1000,260.00,kg,2026-07-28,Bangladesh wet-market reference
+"Chicken (deshi, whole)",Meat,g,1000,520.00,kg,2026-07-28,Bangladesh wet-market reference
+"Beef (with bone)",Meat,g,1000,750.00,kg,2026-07-28,Bangladesh wet-market reference
+"Mutton (goat)",Meat,g,1000,1500.00,kg,2026-07-28,Bangladesh wet-market reference
+"Egg (farm, loose)",Meat,pc,12,130.00,pk,2026-07-28,Bangladesh wet-market reference
+"Duck egg",Meat,pc,12,180.00,pk,2026-07-28,Bangladesh wet-market reference
+"Eggplant (begun)",Vegetables,g,1000,70.00,kg,2026-07-28,Bangladesh wet-market reference
+"Okra (bhindi)",Vegetables,g,1000,80.00,kg,2026-07-28,Bangladesh wet-market reference
+"Bottle gourd (lau)",Vegetables,g,1000,50.00,kg,2026-07-28,Bangladesh wet-market reference
+"Ridge gourd (jhinga)",Vegetables,g,1000,90.00,kg,2026-07-28,Bangladesh wet-market reference
+"Bitter gourd (korola)",Vegetables,g,1000,110.00,kg,2026-07-28,Bangladesh wet-market reference
+"Snake gourd (chichinga)",Vegetables,g,1000,70.00,kg,2026-07-28,Bangladesh wet-market reference
+"Pumpkin (mistikumra)",Vegetables,g,1000,40.00,kg,2026-07-28,Bangladesh wet-market reference
+"Cucumber (shosha)",Vegetables,g,1000,60.00,kg,2026-07-28,Bangladesh wet-market reference
+"Cauliflower (phulkopi)",Vegetables,g,1000,80.00,kg,2026-07-28,Bangladesh wet-market reference
+"Cabbage (bandhakopi)",Vegetables,g,1000,50.00,kg,2026-07-28,Bangladesh wet-market reference
+"Spinach (palong shak)",Vegetables,g,500,40.00,kg,2026-07-28,Bangladesh wet-market reference
+"Red spinach (lal shak)",Vegetables,g,500,50.00,kg,2026-07-28,Bangladesh wet-market reference
+"Water spinach (kalmi shak)",Vegetables,g,500,35.00,kg,2026-07-28,Bangladesh wet-market reference
+"Radish (mula)",Vegetables,g,1000,60.00,kg,2026-07-28,Bangladesh wet-market reference
+"Carrot (gajar)",Vegetables,g,1000,100.00,kg,2026-07-28,Bangladesh wet-market reference
+"Coriander leaf (dhania pata)",Vegetables,g,100,80.00,kg,2026-07-28,Bangladesh wet-market reference
+"Mint leaf (pudina pata)",Vegetables,g,100,90.00,kg,2026-07-28,Bangladesh wet-market reference
+"Lemon (lebu)",Vegetables,pc,12,80.00,pk,2026-07-28,Bangladesh wet-market reference
+"Ginger (fresh, ada)",Vegetables,g,250,150.00,kg,2026-07-28,Bangladesh wet-market reference

@@ -1,0 +1,101 @@
+# Puku CLI session state (local-only)
+/.agents/
+/.puku-cli/
+
+# =============================================================================
+# Secrets — never commit, even by accident
+# =============================================================================
+.env
+.env.backup
+.env.production
+auth.json
+
+# =============================================================================
+# PHP / Composer
+# =============================================================================
+vendor/
+.phpunit.result.cache
+.phpunit.cache/
+Homestead.json
+Homestead.yaml
+
+# =============================================================================
+# Node / Vite
+# =============================================================================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# Database dumps and SQLite dev files
+# =============================================================================
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# OS
+# =============================================================================
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# Logs
+# =============================================================================
+*.log
+storage/logs/
+
+# =============================================================================
+# Laravel framework caches (regenerated on boot, never edit by hand)
+# =============================================================================
+laravel/bootstrap/cache/*
+!laravel/bootstrap/cache/.gitkeep
+laravel/storage/framework/cache/
+laravel/storage/framework/sessions/
+laravel/storage/framework/views/
+laravel/storage/framework/testing/
+
+# Storage symlink created by `php artisan storage:link`
+laravel/public/storage
+
+# Livewire upload staging area (created when users upload files via Livewire)
+laravel/storage/app/
+
+# =============================================================================
+# Docker overrides (local-only)
+# =============================================================================
+docker-compose.override.yml
+
+# =============================================================================
+# Build artifacts
+# =============================================================================
+dist/
+build/
+*.egg-info/

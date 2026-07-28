@@ -1,0 +1,154 @@
+{
+    "recipes": [
+        {
+            "slug": "chicken-biryani",
+            "name_en": "Chicken Biryani",
+            "description": "Aromatic Bangladeshi-style chicken biryani with basmati-style rice and whole spices.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Rice (miniket)", "quantity_in_base_unit": 600.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 300.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Soybean oil (5L bottle)", "quantity_in_base_unit": 120.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 30.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Ginger", "quantity_in_base_unit": 30.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Green chili", "quantity_in_base_unit": 15.000, "scaling_mode": "linear", "sort_order": 6 },
+                { "name_en": "Red chili powder", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 7 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 4.000, "scaling_mode": "linear", "sort_order": 8 },
+                { "name_en": "Bay leaves", "quantity_in_base_unit": 3.000, "scaling_mode": "fixed", "sort_order": 9 },
+                { "name_en": "Salt", "quantity_in_base_unit": 15.000, "scaling_mode": "linear", "sort_order": 10 }
+            ]
+        },
+        {
+            "slug": "beef-bhuna",
+            "name_en": "Beef Bhuna",
+            "description": "Slow-cooked beef bhuna with thick onion-yogurt gravy.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 400.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Tomato", "quantity_in_base_unit": 250.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Soybean oil (5L bottle)", "quantity_in_base_unit": 80.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 25.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Ginger", "quantity_in_base_unit": 25.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Red chili powder", "quantity_in_base_unit": 10.000, "scaling_mode": "linear", "sort_order": 6 },
+                { "name_en": "Coriander powder", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 7 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 4.000, "scaling_mode": "linear", "sort_order": 8 },
+                { "name_en": "Salt", "quantity_in_base_unit": 20.000, "scaling_mode": "linear", "sort_order": 9 }
+            ]
+        },
+        {
+            "slug": "shorshe-ilish",
+            "name_en": "Shorshe Ilish",
+            "description": "Hilsa fish cooked in a pungent mustard paste gravy (no hilsa row in catalog, fish pieces treated as fixed).",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Mustard oil", "quantity_in_base_unit": 80.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 100.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Green chili", "quantity_in_base_unit": 20.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 15.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 4.000, "scaling_mode": "fixed", "sort_order": 5 },
+                { "name_en": "Salt", "quantity_in_base_unit": 10.000, "scaling_mode": "fixed", "sort_order": 6 }
+            ]
+        },
+        {
+            "slug": "dal-masur",
+            "name_en": "Dal (Masur)",
+            "description": "Simple Bengali masur dal tempered with panch phoron flavours.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Masur dal (red lentil)", "quantity_in_base_unit": 250.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 100.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Mustard oil", "quantity_in_base_unit": 30.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 10.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Green chili", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 3.000, "scaling_mode": "linear", "sort_order": 6 },
+                { "name_en": "Salt", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 7 }
+            ]
+        },
+        {
+            "slug": "bhaja-mixed-veg",
+            "name_en": "Bhaja (Mixed Veg Fry)",
+            "description": "Mixed vegetables shallow-fried as a side dish; whole vegetables round to step.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Potato", "quantity_in_base_unit": 300.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Tomato", "quantity_in_base_unit": 200.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 150.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Mustard oil", "quantity_in_base_unit": 40.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 3.000, "scaling_mode": "step", "sort_order": 5 },
+                { "name_en": "Salt", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 6 }
+            ]
+        },
+        {
+            "slug": "khichuri",
+            "name_en": "Khichuri",
+            "description": "Comforting rice-and-lentil khichuri, often served with fried vegetables.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Rice (miniket)", "quantity_in_base_unit": 300.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Masur dal (red lentil)", "quantity_in_base_unit": 200.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Potato", "quantity_in_base_unit": 200.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 100.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Soybean oil (5L bottle)", "quantity_in_base_unit": 60.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Ginger", "quantity_in_base_unit": 15.000, "scaling_mode": "linear", "sort_order": 6 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 4.000, "scaling_mode": "linear", "sort_order": 7 },
+                { "name_en": "Salt", "quantity_in_base_unit": 12.000, "scaling_mode": "linear", "sort_order": 8 }
+            ]
+        },
+        {
+            "slug": "chicken-curry-murgi",
+            "name_en": "Chicken Curry (Murgi)",
+            "description": "Classic Bengali chicken curry with onion-tomato masala base.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 250.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Tomato", "quantity_in_base_unit": 200.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Soybean oil (5L bottle)", "quantity_in_base_unit": 80.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 20.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Ginger", "quantity_in_base_unit": 20.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Red chili powder", "quantity_in_base_unit": 8.000, "scaling_mode": "linear", "sort_order": 6 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 3.000, "scaling_mode": "linear", "sort_order": 7 },
+                { "name_en": "Coriander powder", "quantity_in_base_unit": 5.000, "scaling_mode": "linear", "sort_order": 8 },
+                { "name_en": "Salt", "quantity_in_base_unit": 12.000, "scaling_mode": "linear", "sort_order": 9 },
+                { "name_en": "Green chili", "quantity_in_base_unit": 10.000, "scaling_mode": "linear", "sort_order": 10 }
+            ]
+        },
+        {
+            "slug": "fish-curry-rohu",
+            "name_en": "Fish Curry (Rohu)",
+            "description": "Light Bengali rohu curry with turmeric and green chili.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Onion (local)", "quantity_in_base_unit": 150.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Tomato", "quantity_in_base_unit": 100.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Mustard oil", "quantity_in_base_unit": 60.000, "scaling_mode": "linear", "sort_order": 3 },
+                { "name_en": "Garlic", "quantity_in_base_unit": 15.000, "scaling_mode": "linear", "sort_order": 4 },
+                { "name_en": "Ginger", "quantity_in_base_unit": 10.000, "scaling_mode": "linear", "sort_order": 5 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 4.000, "scaling_mode": "fixed", "sort_order": 6 },
+                { "name_en": "Red chili powder", "quantity_in_base_unit": 5.000, "scaling_mode": "linear", "sort_order": 7 },
+                { "name_en": "Salt", "quantity_in_base_unit": 10.000, "scaling_mode": "linear", "sort_order": 8 }
+            ]
+        },
+        {
+            "slug": "begun-bhaja",
+            "name_en": "Begun Bhaja",
+            "description": "Sliced eggplant shallow-fried; rounding works in whole eggplant units (step).",
+            "base_servings": 2,
+            "ingredients": [
+                { "name_en": "Mustard oil", "quantity_in_base_unit": 40.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Turmeric powder", "quantity_in_base_unit": 2.000, "scaling_mode": "step", "sort_order": 2 },
+                { "name_en": "Salt", "quantity_in_base_unit": 4.000, "scaling_mode": "step", "sort_order": 3 }
+            ]
+        },
+        {
+            "slug": "mishti-doi",
+            "name_en": "Mishti Doi",
+            "description": "Sweetened fermented yogurt; sugar amount held fixed at standard sweetness.",
+            "base_servings": 4,
+            "ingredients": [
+                { "name_en": "Plain yogurt", "quantity_in_base_unit": 500.000, "scaling_mode": "linear", "sort_order": 1 },
+                { "name_en": "Milk (1L packet)", "quantity_in_base_unit": 500.000, "scaling_mode": "linear", "sort_order": 2 },
+                { "name_en": "Sugar", "quantity_in_base_unit": 120.000, "scaling_mode": "fixed", "sort_order": 3 }
+            ]
+        }
+    ]
+}

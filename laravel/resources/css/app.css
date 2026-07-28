@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/** daisyUI */
+@plugin "daisyui" {
+    themes: grocery-light --default, grocery-dark --prefersdark;
+}
+
+/* Mary UI component templates must be scanned so their utility classes are emitted. */
+@source "../../vendor/robsontenorio/mary/src/View/Components/**/*.php";
+@source "../../resources/views/**/*.blade.php";
+@source "../../app/Livewire/**/*.php";
+
+/* Mary UI's dark theme toggle updates this class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-display: "Fraunces", Georgia, serif;
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@plugin "daisyui/theme" {
+    name: "grocery-light";
+    default: true;
+    prefersdark: false;
+    color-scheme: light;
+
+    --color-base-100: #faf6ef;
+    --color-base-200: #f1e9d9;
+    --color-base-300: #ddd0bc;
+    --color-base-content: #1f1a14;
+    --color-primary: #a53f2b;
+    --color-primary-content: #fff8ef;
+    --color-secondary: #0e5e5e;
+    --color-secondary-content: #f0ffff;
+    --color-accent: #d98d2f;
+    --color-accent-content: #211304;
+    --color-neutral: #332c24;
+    --color-neutral-content: #fff8ef;
+    --color-info: #28718c;
+    --color-info-content: #f2fcff;
+    --color-success: #287657;
+    --color-success-content: #f1fff8;
+    --color-warning: #b56f11;
+    --color-warning-content: #fff8e9;
+    --color-error: #ae2d2d;
+    --color-error-content: #fff5f5;
+
+    --radius-selector: 0.35rem;
+    --radius-field: 0.45rem;
+    --radius-box: 1rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+    name: "grocery-dark";
+    default: false;
+    prefersdark: true;
+    color-scheme: dark;
+
+    --color-base-100: #151923;
+    --color-base-200: #0e1018;
+    --color-base-300: #292f3e;
+    --color-base-content: #f8f3e9;
+    --color-primary: #e0a458;
+    --color-primary-content: #271708;
+    --color-secondary: #3ba88e;
+    --color-secondary-content: #061b16;
+    --color-accent: #f1c27d;
+    --color-accent-content: #2b1a07;
+    --color-neutral: #e4d7c5;
+    --color-neutral-content: #17130e;
+    --color-info: #74c7dd;
+    --color-info-content: #071d25;
+    --color-success: #75c79b;
+    --color-success-content: #082016;
+    --color-warning: #f0bd64;
+    --color-warning-content: #291b07;
+    --color-error: #f28d8d;
+    --color-error-content: #2c0b0b;
+
+    --radius-selector: 0.35rem;
+    --radius-field: 0.45rem;
+    --radius-box: 1rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+:root {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        min-width: 320px;
+        background-color: var(--color-base-200);
+        color: var(--color-base-content);
+        font-family: var(--font-sans);
+    }
+
+    :focus-visible {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 3px;
+    }
+
+    ::selection {
+        background-color: var(--color-primary);
+        color: var(--color-primary-content);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+@layer components {
+    .touch-target {
+        min-width: 2.75rem;
+        min-height: 2.75rem;
+    }
+
+    .ledger-rule {
+        border-top: 1px dashed color-mix(in oklab, var(--color-base-content) 25%, transparent);
+    }
+
+    .grain-field {
+        background-image: radial-gradient(color-mix(in oklab, var(--color-base-content) 10%, transparent) 0.7px, transparent 0.7px);
+        background-size: 11px 11px;
+    }
+
+    .card-link {
+        transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .card-link:hover {
+        transform: translateY(-0.25rem);
+        box-shadow: 0 1.25rem 2.5rem color-mix(in oklab, var(--color-neutral) 16%, transparent);
+    }
+
+    .card-link:active {
+        transform: translateY(-0.05rem);
+    }
+}
+
+@media (min-width: 768px) {
+    .mobile-nav-panel {
+        display: flex !important;
+        position: static !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        transform: none !important;
+    }
+}

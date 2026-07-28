@@ -1,0 +1,97 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: smart-grocery-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root}
+      MYSQL_DATABASE: ${DB_DATABASE:-smart_grocery}
+      MYSQL_USER: ${DB_USERNAME:-smart_grocery}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-smart_grocery}
+    volumes:
+      - db_data:/var/lib/mysql
+    # Port 3306 is not published to the host — Laravel and FastAPI reach MySQL
+    # over the docker network at hostname `db:3306`. If you need host-side
+    # access (e.g., a MySQL GUI), uncomment the line below.
+    # ports:
+    #   - "3306:3306"
+    expose:
+      - "3306"
+    networks:
+      - smart-grocery-net
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-root}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  app:
+    build:
+      context: ./laravel
+      dockerfile: Dockerfile
+    container_name: smart-grocery-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_NAME: "Smart Grocery List Maker"
+      APP_ENV: ${APP_ENV:-local}
+      # APP_KEY is intentionally NOT set here so the entrypoint can
+      # generate it into laravel/.env on first boot. If you want to
+      # pin a key, write it into laravel/.env directly.
+      APP_DEBUG: ${APP_DEBUG:-true}
+      APP_URL: ${APP_URL:-http://localhost:8000}
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: ${DB_DATABASE:-smart_grocery}
+      DB_USERNAME: ${DB_USERNAME:-smart_grocery}
+      DB_PASSWORD: ${DB_PASSWORD:-smart_grocery}
+      FASTAPI_URL: ${FASTAPI_URL:-http://api:8001}
+    volumes:
+      # Bind the Laravel source tree into the container. The vendor/
+      # directory lives inside the image so we don't have to run
+      # composer install on the host. Override individual entries by
+      # creating a docker-compose.override.yml on the host.
+      - ./laravel:/var/www/html
+      # Anonymous volume over the image's vendor/ so the host mount
+      # above doesn't shadow it.
+      - vendor:/var/www/html/vendor
+    ports:
+      - "8000:80"
+    networks:
+      - smart-grocery-net
+
+  api:
+    build:
+      context: ./python
+      dockerfile: Dockerfile
+    container_name: smart-grocery-api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: ${DB_DATABASE:-smart_grocery}
+      DB_USERNAME: ${DB_USERNAME:-smart_grocery}
+      DB_PASSWORD: ${DB_PASSWORD:-smart_grocery}
+    volumes:
+      - ./python:/app
+    ports:
+      - "8001:8001"
+    networks:
+      - smart-grocery-net
+
+volumes:
+  db_data:
+    driver: local
+  vendor:
+    driver: local
+
+networks:
+  smart-grocery-net:
+    driver: bridge

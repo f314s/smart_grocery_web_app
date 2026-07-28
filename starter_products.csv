@@ -1,0 +1,31 @@
+﻿SL No,Item Name,Local Name,Category,Quantity / Unit,Price (BDT)
+1,Potato,Aloo (আলু),Vegetable,1 kg,55
+2,Tomato,Tomato (টমেটো),Vegetable,1 kg,60
+3,Eggplant / Brinjal,Begun (বেগুন),Vegetable,1 kg,70
+4,Green Chili,Kacha Morich (কাঁচা মরিচ),Vegetable,250 g,40
+5,Onion,Piyaj (পিঁয়াজ),Vegetable,1 kg,90
+6,Garlic,Loshun (রশুন),Vegetable,250 g,60
+7,Ginger,Ada (আদা),Vegetable,250 g,70
+8,Cucumber,Sosha (শসা),Vegetable,1 kg,50
+9,Bitter Gourd,Korola (করলা),Vegetable,1 kg,80
+10,Pointed Gourd,Ptol (পটল),Vegetable,1 kg,60
+11,Bottle Gourd,Lau (লাউ),Vegetable,1 piece,70
+12,Okra / Lady's Finger,Dherosh (ঢেঁড়শ),Vegetable,1 kg,50
+13,Cauliflower,Fulkopi (ফুলকপি),Vegetable,1 piece,50
+14,Cabbage,Bandhakopi (বাঁধাকপি),Vegetable,1 piece,45
+15,Pumpkin,Misty Kumra (মিষ্টি কুমড়া),Vegetable,1 kg,40
+16,Spinach,Palong Shak (পালং শাক),Vegetable,1 bundle,25
+17,Red Amaranth,Lal Shak (লাল শাক),Vegetable,1 bundle,20
+18,Beef,Gorur Mangsho (গরুর মাংস),Meat,1 kg,780
+19,Mutton / Goat Meat,Khashir Mangsho (খাসির মাংস),Meat,1 kg,1100
+20,Broiler Chicken,Broiler Murgi (ব্রয়লার মুরগি),Meat,1 kg,175
+21,Sonali Chicken,Sonali Murgi (সোনালী মুরগি),Meat,1 kg,300
+22,Deshi Chicken,Deshi Murgi (দেশি মুরগি),Meat,1 kg,550
+23,Duck Meat,Hashir Mangsho (হাঁসের মাংস),Meat,1 kg,650
+24,Turmeric Powder,Holud Gurow (হলুদ গুঁড়া),Spice,200 g,75
+25,Red Chili Powder,Morich Gurow (মরিচ গুঁড়া),Spice,200 g,90
+26,Cumin Seeds,Jira (জিরা),Spice,100 g,95
+27,Coriander Powder,Dhania Gurow (ধনিয়া গুঁড়া),Spice,200 g,60
+28,Cardamom,Elachi (এলাচ),Spice,50 g,180
+29,Cinnamon,Daruchini (দারুচিনি),Spice,100 g,65
+30,Clove,Lobongo (লবঙ্গ),Spice,50 g,90
